@@ -1,0 +1,2 @@
+# iSCSI Fuzzer Dependencies
+boofuzz>=0.4.2
